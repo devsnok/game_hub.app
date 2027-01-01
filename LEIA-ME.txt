@@ -1,0 +1,31 @@
+GAMEHUB LAUNCHER V7
+
+Tela inicial:
+- PlayStation 1, 2, 3, 4 e 5 em ícones circulares.
+- Um único ícone Xbox na tela inicial.
+- Ao escolher Xbox, aparecem quatro gerações: Xbox original, Xbox 360, Xbox One e Xbox Series X|S.
+
+Imagens:
+- Mantém as imagens Steam CDN quando disponíveis.
+- Para jogos sem imagem ou com imagem Steam indisponível, consulta automaticamente as miniaturas da Wikipédia.
+- A primeira abertura pode levar alguns segundos para carregar as artes. É necessária conexão com a internet.
+- SteamGridDB também oferece capas, fundos e logos para jogos clássicos; integração direta exige uma chave API pessoal gratuita.
+
+Controles:
+- Setas navegam e emitem som; Enter seleciona; Esc volta.
+- No menu Xbox, Esc retorna à escolha de consoles.
+- Biblioteca: setas esquerda/direita trocam jogos.
+
+O botão Jogar é demonstrativo. Para iniciar jogos, integre emuladores/jogos legalmente obtidos. O projeto não inclui ROMs ou BIOS.
+
+
+V8
+- Tela inicial nova, com Nintendo Switch e Steam.
+- Ícones: coloque imagens quadradas em icons/ com os nomes ps1.png, ps2.png, ps3.png, ps4.png, ps5.png, xbox.png, switch.png, steam.png (Xbox por geração: xbox0.png a xbox3.png).
+- Capas próprias: capas/ com o nome plataforma-jogo.jpg, sem acentos (ex.: ps1-tekken-3.jpg, ps2-black.jpg).
+- Sem capa local, o site busca na Steam e depois na Wikipédia (precisa de internet).
+- Capas e logos pertencem aos donos das marcas. Antes de publicar o site, confirme que pode usá-los.
+
+COMO USAR OS EMULADORES
+Instale o Python 3 e execute: python gamehub.py
+As configurações ficam em config.json.

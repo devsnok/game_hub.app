@@ -1,0 +1,15 @@
+/* Vidro + PlayStation, sem azul */
+#login{box-sizing:border-box;width:min(400px,calc(100vw - 32px));padding:36px 32px 28px;border:1px solid #ffffff40;border-radius:28px;background:#ffffff14;backdrop-filter:blur(18px);box-shadow:0 30px 90px #0009;color:#fff;font-family:Outfit,system-ui,sans-serif}
+#login::backdrop{background:rgba(5,7,13,.3);backdrop-filter:blur(2px)}
+#login form{display:flex;flex-direction:column;gap:10px}
+#login .brand,#login .brand span{text-align:center;color:#fff}
+#login .brand{margin-bottom:14px}
+#login input{padding:10px 2px;border:0;border-bottom:2px solid #ffffff66;border-radius:0;outline:0;background:transparent;color:#fff;font:inherit}
+#login input:focus{border-bottom-color:#fff}
+#login button{margin-top:14px;padding:13px;border:0;border-radius:99px;background:#fffffff0;color:#111;font:inherit;font-weight:700;cursor:pointer}
+#login button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#login button:disabled{opacity:.5;cursor:wait}
+#login p{min-height:1.2em;margin:0;text-align:center;color:#ffb0b0}
+#login form::after{content:"\25B3  \25CB  \2715  \25A1";white-space:pre;text-align:center;opacity:.55;letter-spacing:6px}
+#login a{padding:12px;border:1px solid #ffffff80;border-radius:99px;color:#fff;text-align:center;text-decoration:none;font-weight:700}
+#login a:hover,#login a:focus-visible{background:#ffffff1f}

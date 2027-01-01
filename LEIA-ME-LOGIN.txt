@@ -1,0 +1,10 @@
+LOGIN COM KEYAUTH
+
+1. Crie uma conta em keyauth.cc e crie um aplicativo.
+2. Abra login.js e preencha name, ownerid e ver com os valores do painel.
+3. No painel, crie um usuário (usuário e senha) com uma assinatura ativa.
+4. Se o login falhar por HWID, desative o "HWID Lock" do aplicativo.
+5. Abra o site (python gamehub.py) e entre com o usuário criado.
+
+ATENÇÃO: o login roda no navegador. Quem souber usar as ferramentas do
+navegador consegue pular a tela. Não guarde nada secreto nos arquivos do site.

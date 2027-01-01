@@ -1,0 +1,111 @@
+.ambient{background:radial-gradient(ellipse at 50% 108%,#5a421a66,transparent 46%),radial-gradient(ellipse at 50% 52%,#1b366b99,transparent 60%),linear-gradient(#02040a,#08112a 58%,#04060d)}
+#consoleScreen{--f:"Outfit","Segoe UI",system-ui,sans-serif;font-family:var(--f);min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4vh 2vw}
+#consoleScreen.hidden{display:none}
+#consoleScreen .welcome{font-weight:300;font-size:clamp(14px,1.5vw,20px);color:#e6c98f;letter-spacing:.04em}
+#consoleScreen h1{font-weight:200;font-size:clamp(26px,3.9vw,60px);line-height:1.15;margin:.3em 0;text-wrap:balance}
+#consoleScreen .sub{font-weight:300;margin:0;color:#aab6d0}
+#consoleScreen .console-row{position:relative;display:flex;flex-wrap:nowrap;justify-content:center;align-items:flex-start;gap:clamp(4px,1.6vw,28px);width:100%;max-width:1320px;margin:clamp(28px,8vh,80px) auto;padding:14px 0;overflow:visible}
+#consoleScreen .console-row::before{content:"";position:absolute;inset:-35% 4%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse closest-side,#4f8dff38,transparent)}
+#consoleScreen .console-choice{flex:1 1 0;min-width:0;max-width:136px;margin:0;padding:0;gap:clamp(8px,1.2vw,16px);opacity:.9;transition:transform .25s,opacity .25s}
+#consoleScreen .console-choice.selected{opacity:1;transform:translateY(-6px) scale(1.1);margin:0}
+#consoleScreen .disc{container-type:inline-size;width:min(100%,118px);height:auto;aspect-ratio:1;border-radius:50%;box-shadow:0 14px 26px #000a,0 0 22px #4f8dff30}
+#consoleScreen .disc::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse 62% 34% at 45% 13%,#ffffff55,transparent 72%);box-shadow:inset 0 2px 2px #ffffff55,inset 0 -9px 18px #0007}
+#consoleScreen .selected .disc{box-shadow:0 0 0 2px #f1d79a,0 0 34px #e8b95a88,0 18px 30px #000c}
+#consoleScreen .disc b{font:300 25cqw var(--f)!important;font-style:normal!important;letter-spacing:.08em!important}
+#consoleScreen .disc.xbox b{font-size:21cqw!important}
+#consoleScreen .disc.has-icon b{visibility:hidden}
+#consoleScreen .disc.ps1:not(.has-icon){background:radial-gradient(circle at 34% 24%,#aab2c2,#596175 38%,#262b3a 72%,#10131d);color:#fff}
+#consoleScreen .disc.ps1:not(.has-icon) b{font-size:29cqw!important;text-shadow:0 2px 6px #000a}
+#consoleScreen .disc.ps1:not(.has-icon)::before{content:"";position:absolute;left:30%;right:30%;top:69%;height:3.5cqw;border-radius:9px;background:linear-gradient(90deg,#e8434f 25%,#f2c14e 0 50%,#38b56a 0 75%,#3d86e0 0)}
+#consoleScreen small{font:300 clamp(9px,1.05vw,15px)/1.25 var(--f);color:#dbe2f2;text-align:center;overflow-wrap:anywhere}
+@media(max-width:600px){#consoleScreen{padding:4vh 4px}#consoleScreen .console-row{gap:2px}#consoleScreen small{font-size:1.85vw;overflow-wrap:normal;letter-spacing:-.01em}}
+
+/* Tela inicial estilo console */
+:root{--u:clamp(36px,min(3.3vw,6vh),92px)}
+#consoleScreen{padding:3vh calc(var(--u)*3.6 + 10px)}
+#consoleScreen .marca{margin:0 0 1vh;font-weight:300;letter-spacing:.45em}
+.canto{position:absolute;top:3vh;right:3vw;display:flex;gap:18px;align-items:center;font-size:clamp(16px,1.6vw,34px);font-weight:300}
+.canto button{background:none;border:0;font-size:.9em;cursor:pointer}
+#consoleScreen h1{font-size:clamp(24px,min(3.4vw,7vh),96px)}
+#consoleScreen .console-row{max-width:none;gap:clamp(3px,.8vw,24px)}
+#consoleScreen .console-choice{position:relative;max-width:11vw;animation:surgir .5s calc(var(--n)*.035s) backwards}
+#consoleScreen .disc{width:min(100%,9vw,18vh)}
+#consoleScreen .console-choice:active{scale:.94}
+#consoleScreen small{font-size:clamp(9px,.85vw,22px)}
+.disc i{position:absolute;bottom:13%;left:0;right:0;z-index:1;text-align:center;font:600 16cqw Outfit,sans-serif;text-shadow:0 1px 4px #000}
+.console-choice u{position:absolute;top:0;right:4%;text-decoration:none;background:#10131dee;border-radius:50%;padding:4px 6px;font-size:12px}
+@keyframes surgir{from{opacity:0;translate:0 24px}}
+.pad{position:fixed;bottom:10px;z-index:4;width:calc(var(--u)*3.4);padding:calc(var(--u)*.2);display:grid;grid-template-columns:1fr 1fr;gap:6px;justify-items:center;border-radius:var(--u);background:#ffffff0c;border:1px solid #ffffff2e;backdrop-filter:blur(10px);box-shadow:0 14px 40px #0008;touch-action:none}
+.esq{left:10px}.dir{right:10px}
+.pad button{width:var(--u);height:var(--u);border-radius:50%;border:1px solid #ffffff50;background:linear-gradient(160deg,#ffffff38,#ffffff0d);color:#fff;font-size:calc(var(--u)*.36);box-shadow:inset 0 2px 3px #fff4,0 5px 12px #0007;cursor:pointer;padding:0}
+.pad button:active{transform:scale(.9);background:#5c9cff88}
+.pad .om{width:90%;height:calc(var(--u)*.7);border-radius:12px}
+.cruz{grid-column:1/-1;display:grid;grid-template:repeat(3,var(--u))/repeat(3,var(--u))}
+.cruz .c{grid-area:1/2}.cruz .e{grid-area:2/1}.cruz .d{grid-area:2/3}.cruz .x{grid-area:3/2}
+.pad .analog{width:calc(var(--u)*1.25);height:calc(var(--u)*1.25);background:radial-gradient(circle,#bcc4d8 0 34%,#1a2033 37%,#ffffff22 70%)}
+.pad .ps{align-self:center}
+.painel{color:#fff;background:#0d1224f2;border:1px solid #ffffff30;border-radius:18px;padding:24px;width:min(340px,90vw)}
+.painel::backdrop{background:#000a;backdrop-filter:blur(6px)}
+.painel :is(button,input,select){display:block;width:100%;margin:8px 0;padding:11px;border-radius:9px;border:1px solid #ffffff30;background:#1b2440;color:#fff}
+.painel [hidden]{display:none}
+#libraryScreen .hero-content{left:calc(var(--u)*3.4 + 34px);max-width:min(520px,calc(100vw - var(--u)*7 - 60px))}
+.arte img{right:calc(var(--u)*3.4 + 34px)}
+@media(max-width:1099px),(orientation:portrait){
+ :root{--u:clamp(30px,8vw,52px)}
+ #consoleScreen{padding:8vh 10px calc(var(--u)*6.5)}
+ #consoleScreen .console-row{flex-wrap:wrap;margin:24px 0}
+ #consoleScreen .console-choice{flex:0 0 15%;max-width:120px}
+ #consoleScreen .disc{width:min(100%,90px)}
+ #libraryScreen .hero-content{left:6%;max-width:88vw;bottom:calc(var(--u)*6.2)}
+}
+
+/* Sem controles laterais, tela de senha e luz de cima */
+#consoleScreen{padding:3vh 3vw}
+#libraryScreen .hero-content{left:6%;max-width:min(520px,88vw)}
+.arte img{right:9%}
+.ambient::before{content:"";position:absolute;left:10%;right:10%;top:-12%;height:90%;background:radial-gradient(ellipse 45% 75% at 50% 0,#dbe8ff70,#6f9dff24 45%,transparent 72%);transform-origin:top;animation:luz 9s ease-in-out infinite alternate}
+@keyframes luz{from{opacity:.65;transform:rotate(-5deg)}to{opacity:1;transform:rotate(5deg)}}
+.senha{width:min(320px,94vw);max-height:98vh;border:0;border-radius:18px;padding:18px;text-align:center;color:#fff;background:linear-gradient(160deg,#222c46,#0e1224);font-family:Outfit,"Segoe UI",sans-serif}
+.senha::backdrop{background:#04060ee6;backdrop-filter:blur(8px)}
+.senha>img{width:58px;height:58px;border-radius:50%}
+.senha h2{font-weight:200;font-size:28px;margin:8px 0}
+.senha select{width:100%;padding:8px;border-radius:8px;background:#1b2440;color:#fff}
+.senha [hidden]{display:none}
+.bolas{display:flex;justify-content:center;gap:16px;margin:8px}
+.bolas i{width:11px;height:11px;border-radius:50%;border:2px solid #9aa3bb}.bolas i.cheia{background:#fff;border-color:#fff}
+.senha p{min-height:18px;margin:4px;color:#ff9a9a;font-size:13px}
+.teclado{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.teclado button{height:min(48px,8vh);border:0;border-radius:8px;background:#ffffff14;color:#fff;font:400 17px Outfit,sans-serif;cursor:pointer}
+.teclado button:hover,.teclado button:focus-visible{background:#f2f5fd;color:#111729}
+.volta{margin-top:14px;background:none;border:0;color:#fff;cursor:pointer}
+@media(max-width:1099px),(orientation:portrait){#consoleScreen{padding:8vh 10px}#libraryScreen .hero-content{bottom:6%}}
+.senha .selo{display:inline-grid;place-items:center;width:58px;height:58px;border-radius:50%;background-size:cover;font-size:18px}
+.senha .selo.ps1{background-color:#596175}
+.botao-tela{border:1px solid #ffffff40!important;background:#ffffff14!important;color:#fff;border-radius:8px;padding:8px 14px;font:300 14px Outfit,"Segoe UI",sans-serif!important;cursor:pointer}
+#libraryScreen .library-topline .botao-tela{margin-left:auto}
+#libraryScreen .library-topline .botao-tela+.sound{margin-left:0}
+#gh{width:min(560px,92vw);max-height:88vh;overflow:auto}#gh[open]{animation:ghin .2s}#gh label{display:block;margin:8px 0;text-align:left}#gh input:not([type=checkbox]),#gh select{display:block;width:100%;padding:8px;font:inherit}#gh :focus-visible{outline:2px solid #fff}@keyframes ghin{from{opacity:0;transform:scale(.97)}}
+#gh[open]{position:fixed;inset:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border:0;border-radius:0;padding:6vh 6vw;background:radial-gradient(ellipse 30% 70% at 22% 0,#a58d8755,transparent),linear-gradient(120deg,#1d1f2b,#0c101b);color:#f6f7fb;font-family:"Outfit","Segoe UI",sans-serif;font-weight:200;overflow:auto}
+#gh h2{font-weight:200;text-align:left}#gh .corpo,#listaContas,#lupa{max-width:900px;margin-inline:auto}
+#gh .linha{display:block;width:100%;text-align:left;padding:18px 20px;background:none;color:inherit;font:200 1.15rem "Outfit",sans-serif;border:2px solid transparent;border-bottom:1px solid #ffffff1c;border-radius:4px}
+#gh .linha:focus,#gh .linha:hover{border-color:#b9aab0}
+
+/* Modo leve: sem os efeitos que mais pesam */
+.ambient::before{animation:none}
+.arte::after{display:none}
+.arte:not(.larga) .foto{inset:0;filter:brightness(.4)}
+.arte .foto{animation:none}
+.pad,.painel::backdrop,.senha::backdrop{backdrop-filter:none}
+
+/* Telas de carregamento dos consoles */
+#telaConsole{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;overflow:hidden;color:#fff;background:#05070f center/cover no-repeat}
+#telaConsole[open]{display:flex;flex-direction:column;align-items:center;justify-content:center}
+#telaConsole p{position:relative;margin:0;font:200 clamp(30px,6vw,72px) Outfit,"Segoe UI",sans-serif;letter-spacing:.14em;text-align:center}
+#telaConsole span{position:absolute;bottom:9%;width:34px;height:34px;border-radius:50%;border:3px solid #ffffff35;border-top-color:#fff;animation:girar .9s linear infinite}
+#telaConsole .enfeite{position:absolute;width:min(70vmin,520px);aspect-ratio:1;border-radius:50%}
+#telaConsole.foto .enfeite{display:none}
+#telaConsole.ps1{background:radial-gradient(circle,#6b7080,#262936 55%,#0b0c12)}
+#telaConsole.ps1 .enfeite{border:2px solid #ffffff20;border-top-color:#ffcf70;border-bottom-color:#8fd3ff;animation:girar 6s linear infinite}
+#telaConsole.ps2{background:radial-gradient(circle at 50% 60%,#14286e,#060a24 55%,#01020a)}
+#telaConsole.ps2 .enfeite{background:conic-gradient(transparent,#3f7bff55,transparent 35%,transparent 50%,#7ad7ff44,transparent 85%);-webkit-mask:radial-gradient(transparent 55%,#000 62%,transparent 71%);mask:radial-gradient(transparent 55%,#000 62%,transparent 71%);animation:girar 4s linear infinite}
+@media(orientation:portrait){#telaConsole.foto{background-size:contain}}

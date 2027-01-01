@@ -1,0 +1,37 @@
+.so-xbox{display:none}
+body.xbox-lib{overflow:hidden;--u2:min(1vw,1.7vh)}
+body.xbox-lib .top .brand,body.xbox-lib .top nav{visibility:hidden}
+body.xbox-lib #libraryScreen .library-topline{position:fixed;z-index:4;top:76px;left:24px;right:24px}
+body.xbox-lib .platform-label{text-shadow:0 2px 8px #000}
+body.xbox-lib #back{display:none}
+body.xbox-lib #libraryScreen .library-topline .botao-tela{margin-left:auto}
+body.xbox-lib #libraryScreen .hero::before{background:linear-gradient(180deg,#000a,transparent 25%,transparent 45%,#000c 100%)}
+/* fileira de jogos */
+body.xbox-lib #libraryScreen .game-strip-wrap{position:fixed;left:0;right:0;bottom:22vh;padding:0;-webkit-mask:none;z-index:3}
+body.xbox-lib #libraryScreen .game-strip{align-items:flex-end;gap:calc(var(--u2)*.8);padding:12px 24px}
+body.xbox-lib #libraryScreen .game-tile{position:relative;flex:0 0 calc(var(--u2)*8.6);height:calc(var(--u2)*8.6);border-radius:8px;opacity:1;overflow:hidden}
+body.xbox-lib #libraryScreen .game-tile img{width:100%;height:100%;object-fit:cover}
+body.xbox-lib #libraryScreen .game-tile.selected{flex-basis:calc(var(--u2)*13);height:calc(var(--u2)*13);box-shadow:0 0 0 3px #111,0 0 0 7px #8b5cf6}
+body.xbox-lib #libraryScreen .game-tile.selected::after{content:attr(aria-label);position:absolute;left:0;right:0;bottom:0;padding:22px 8px 7px;background:linear-gradient(transparent,#000e 45%);font:600 13px/1.2 "Segoe UI",sans-serif;text-align:left;z-index:2}
+/* título do jogo e blocos grandes */
+body.xbox-lib #libraryScreen .hero-content{position:static;transform:none;max-width:none}
+body.xbox-lib #libraryScreen .hero-content>p,body.xbox-lib #libraryScreen .hero-foot,body.xbox-lib #retry,body.xbox-lib .hero-actions .more:not(#moreButton){display:none}
+body.xbox-lib #libraryScreen .hero h1,body.xbox-lib #libraryScreen #logo,body.xbox-lib .game-platform-tag{position:absolute;left:28px;z-index:2}
+body.xbox-lib .game-platform-tag{top:132px}
+body.xbox-lib #libraryScreen .hero h1,body.xbox-lib #libraryScreen #logo{top:164px;margin:0;max-width:55vw;font-size:clamp(24px,calc(var(--u2)*3.4),52px);text-shadow:0 3px 14px #000}
+body.xbox-lib #libraryScreen #logo{max-height:18vh;object-fit:contain}
+body.xbox-lib #libraryScreen [hidden]{display:none}
+body.xbox-lib .arte img{bottom:auto;top:18%;max-height:34vh!important}
+body.xbox-lib .hero-actions{position:absolute;z-index:3;left:24px;right:24px;bottom:2.5vh;height:17vh;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0}
+body.xbox-lib .hero-actions button{display:block;width:100%;height:100%;margin:0;padding:8px;border:0;border-radius:10px;color:#fff;font:600 clamp(13px,calc(var(--u2)*1.6),22px) "Segoe UI",sans-serif;cursor:pointer}
+body.xbox-lib #playButton{background:linear-gradient(135deg,#107c10,#0b5a0b)}
+body.xbox-lib #moreButton{background:linear-gradient(135deg,#5b33b5,#3d2285);font-size:28px}
+body.xbox-lib .bloco-consoles{background:linear-gradient(135deg,#1f4e8c,#12315c)}
+body.xbox-lib .bloco-config{background:#ffffff26}
+body.xbox-lib .hero-actions button:hover,body.xbox-lib .hero-actions button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:700px),(orientation:portrait){body.xbox-lib{--u2:2.4vw}body.xbox-lib .hero-actions{grid-template-columns:repeat(2,1fr);height:20vh}body.xbox-lib #libraryScreen .game-strip-wrap{bottom:25vh}}
+body.xbox-lib #libraryScreen .game-tile{color:#fff}
+body.xbox-lib #libraryScreen .game-tile.selected::after{color:#fff}
+body.xbox-lib #libraryScreen .game-tile.selected:not(.has-image) .tile-fallback{padding-bottom:28px}
+body.xbox-lib #moreButton{font-size:0}
+body.xbox-lib #moreButton::after{content:"••• Opções";font:600 clamp(13px,calc(var(--u2)*1.6),22px) "Segoe UI",sans-serif}
