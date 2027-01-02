@@ -1,0 +1,7 @@
+GERADOR DE CONTAS — GITHUB PAGES
+
+Para publicar no GitHub Pages, envie os arquivos gerador.html, gerador-page.js e gerador-page.css junto com o restante do projeto. Depois abra: https://SEU-USUARIO.github.io/SEU-REPOSITORIO/gerador.html
+
+O gerador desta página é estático: funciona no navegador e não precisa de gamehub.py, servidor ou API. A lista de jogos e as contas cadastradas ficam no arquivo gerador-page.js.
+
+PRIVACIDADE: mesmo em um repositório privado, os arquivos entregues ao navegador podem ser inspecionados por quem tiver acesso ao site. Não use este método para proteger senhas importantes. O GitHub Pages não oferece autenticação privada por si só.

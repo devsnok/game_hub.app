@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GameHub — Gerador de Conta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gerador-page.css">
+</head>
+<body>
+<main class="page">
+  <header><a class="brand" href="index.html">GAME<span>HUB</span></a><span class="tag">STEAM / CONTAS</span></header>
+  <section class="intro"><p class="eyebrow">GAMEHUB / STEAM</p><h1>Gerador de Conta</h1><p>Pesquise um jogo, selecione e clique em gerar para consultar as credenciais cadastradas.</p></section>
+  <section class="panel">
+    <label for="busca">Pesquisar jogo</label><input id="busca" type="search" placeholder="Digite o nome do jogo…" autocomplete="off">
+    <label for="jogo">Escolha um jogo</label><select id="jogo" size="9"></select>
+    <button id="gerar" type="button">GERAR CONTA</button>
+    <div id="resultado" class="result" aria-live="polite">As credenciais aparecerão aqui após selecionar um jogo e clicar em GERAR.</div>
+  </section>
+  <p class="notice">Somente contas cadastradas são exibidas. Jogos sem conta disponível não geram credenciais.</p>
+  <footer>GameHub · Gerador de Conta <a href="index.html">Voltar ao início</a></footer>
+</main>
+<script src="gerador-page.js"></script>
+</body></html>
