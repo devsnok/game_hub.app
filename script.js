@@ -23,7 +23,7 @@ function findArt(p,g,kind){
 }
 async function buscarArte(p,g,kind){
  const pasta=kind==="library_hero"?"fundos":"capas";
- const tentativas=[`${pasta}/${slug(p.short)}-${slug(g.title)}.jpg`,...(g.app?[artUrl(g.app,kind),artUrl(g.app,kind+"_2x")]:[])];
+ const tentativas=[`${pasta==="fundos"?"":"capas/"}${slug(p.short)}-${slug(g.title)}.jpg`,...(g.app?[artUrl(g.app,kind),artUrl(g.app,kind+"_2x")]:[])];
  for(const u of tentativas){const im=await loads(u);if(im)return im}
  const w=await wikiArt(g.wiki);return w?loads(w):null;
 }
@@ -61,7 +61,7 @@ async function selectGame(i,playSound=true){
 
 let xboxGenMode=false;
 const xboxIndices=[5,6,7,8];
-function disc(id,cls,label,name,data){return `<button class="console-choice" ${data} type="button"><span class="disc ${cls}"><b>${label}</b><img src="icons/${id}.png" alt="" onload="this.parentElement.classList.add('has-icon')" onerror="this.remove()"></span><small>${name}</small></button>`}
+function disc(id,cls,label,name,data){return `<button class="console-choice" ${data} type="button"><span class="disc ${cls}"><b>${label}</b><img src="${id}.png" alt="" onload="this.parentElement.classList.add('has-icon')" onerror="this.remove()"></span><small>${name}</small></button>`}
 function renderConsoles(){
  const row=$("consoleRow"),P=platforms;
  row.innerHTML=xboxGenMode

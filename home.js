@@ -5,7 +5,7 @@ const gravar=t=>{try{localStorage.setItem("gh-travas",JSON.stringify(t))}catch{}
 const hash=async s=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,"0")).join("");
 renderConsoles=function(){
  const t=ler(),row=$("consoleRow"),gen={"XBOX 360":"360","XBOX ONE":"ONE","XBOX SERIES":"X|S"};
- const botao=(data,style,texto,nome,p)=>`<button class="console-choice" type="button" ${data} style="--n:${row.n++}"><span class="disc ${style}"><b>${texto}</b><img src="icons/${style}.png" alt="" onload="this.parentElement.classList.add('has-icon')" onerror="this.remove()">${p&&gen[p.short]?`<i>${gen[p.short]}</i>`:""}</span><small>${nome}</small>${p&&t[p.short]?'<u>🔒</u>':""}</button>`;
+ const botao=(data,style,texto,nome,p)=>`<button class="console-choice" type="button" ${data} style="--n:${row.n++}"><span class="disc ${style}"><b>${texto}</b><img src="${style}.png" alt="" onload="this.parentElement.classList.add('has-icon')" onerror="this.remove()">${p&&gen[p.short]?`<i>${gen[p.short]}</i>`:""}</span><small>${nome}</small>${p&&t[p.short]?'<u>🔒</u>':""}</button>`;
  const um=i=>botao(`data-i="${i}"`,platforms[i].style,platforms[i].short,platforms[i].name,platforms[i]);
  row.n=0;
  row.innerHTML=xboxGenMode?xboxIndices.map(um).join("")+botao("data-sair",'back-disc',"←","Voltar")
@@ -31,7 +31,7 @@ async function digitar(k){
 }
 cadeado.onclick=e=>{const k=e.target.dataset.k;if(k)digitar(k);else if(e.target.classList.contains("volta"))cadeado.close()};
 cadeado.onkeydown=e=>{if(/^\d$/.test(e.key))digitar(e.key);else if(e.key==="Backspace")digitar("⌫")};
-const retrato=()=>{const p=platforms.find(p=>p.short===lista.value),u=`icons/${p.style}.png`,im=new Image();icone.className="selo disc "+p.style;icone.style.backgroundImage="";icone.textContent=p.short;im.onload=()=>{icone.textContent="";icone.style.backgroundImage=`url(${u})`};im.src=u};
+const retrato=()=>{const p=platforms.find(p=>p.short===lista.value),u=`${p.style}.png`,im=new Image();icone.className="selo disc "+p.style;icone.style.backgroundImage="";icone.textContent=p.short;im.onload=()=>{icone.textContent="";icone.style.backgroundImage=`url(${u})`};im.src=u};
 lista.onchange=retrato;
 function abrirPainel(nome,plataforma,escolher,acaoSenha){
  lista.innerHTML=platforms.map(p=>`<option value="${p.short}">${p.name}${ler()[p.short]?" 🔒":""}</option>`).join("");

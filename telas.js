@@ -13,7 +13,7 @@ const abrirBiblioteca=openLibrary;
 const fim=()=>{clearTimeout(d.prazo);terminar=null;d.querySelector("video")?.pause();d.close();d.replaceChildren();abrindo=false;abrirBiblioteca();$("back").focus()};
 const mostrar=nome=>{d.className=nome;inicio=performance.now();terminar=fim;if(!d.open)d.showModal()};
 async function imagem(p){
- const img=await loads(`telas/${p.style}.jpg`);
+ const img=await loads(`${p.style}.jpg`);
  if(!img){if(d.open)return fim();abrindo=false;return abrirBiblioteca()}
  d.innerHTML=`<img src="${img.url}" alt="${p.name}"><span class="giro" role="status" aria-label="Carregando"></span>`;
  mostrar(p.style);d.prazo=setTimeout(fim,3000);
@@ -25,7 +25,7 @@ openLibrary=()=>{
  abrindo=true;
  if(!videos.includes(p.style))return imagem(p);
  const v=document.createElement("video");
- v.playsInline=true;v.preload="auto";v.muted=!soundOn;v.volume=.8;v.src=`telas/${p.style}.mp4`;
+ v.playsInline=true;v.preload="auto";v.muted=!soundOn;v.volume=.8;v.src=`${p.style}.mp4`;
  let falhou=false;
  const falha=()=>{if(falhou||terminar===null)return;falhou=true;clearTimeout(d.prazo);imagem(p)};
  v.onended=fim;v.onerror=falha;
