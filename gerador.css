@@ -1,0 +1,25 @@
+/* Gerador de Conta Steam */
+#gh .gerador-topo{max-width:900px;margin:0 auto 28px}
+#gh .gerador-kicker{font-size:11px;letter-spacing:.22em;color:#9aa8c2}
+#gh .gerador-topo h2{font-size:clamp(30px,5vw,48px);margin:8px 0}
+#gh .gerador-topo p,#gh .gerador-aviso{color:#aeb8ca;font-size:14px;line-height:1.6}
+#gh .gerador-card{max-width:900px;margin:0 auto;padding:clamp(18px,3vw,32px);border:1px solid #ffffff20;border-radius:18px;background:linear-gradient(145deg,#ffffff0b,#ffffff04);box-shadow:0 20px 60px #0003}
+#gh .gerador-card label{font-size:14px;color:#dce3f1;margin:0 0 9px}
+#gh #geradorBusca,#gh #geradorJogo{width:100%;padding:13px 15px;margin:8px 0 12px;border:1px solid #ffffff24;border-radius:10px;background:#111827;color:#f7f8fb;font:inherit}
+#gh #geradorJogo{height:210px;overflow:auto}
+#gh #geradorJogo option{padding:8px;border-radius:5px}
+#gh #geradorJogo option:checked{background:#52658a linear-gradient(0deg,#52658a,#52658a);color:#fff}
+#gh .gerador-primary,#gh .gerador-copy{display:block;width:100%;padding:14px;border:0;border-radius:10px;background:#e9edf5;color:#111827;font:600 13px Outfit,"Segoe UI",sans-serif;letter-spacing:.12em;cursor:pointer}
+#gh .gerador-primary:hover,#gh .gerador-copy:hover{background:#fff;transform:translateY(-1px)}
+#gh .gerador-resultado{margin-top:18px;padding:18px;border:1px solid #ffffff1c;border-radius:12px;background:#080d18;min-height:75px}
+#gh .gerador-muted{color:#8f9bb0;font-size:13px}
+#gh .gerador-conta{display:grid;gap:14px}
+#gh .gerador-conta>div{display:grid;gap:5px;padding-bottom:10px;border-bottom:1px solid #ffffff15;overflow-wrap:anywhere}
+#gh .gerador-conta small{color:#94a3b8;letter-spacing:.16em;font-size:10px}
+#gh .gerador-conta strong{font-size:clamp(16px,2vw,21px);font-weight:400;color:#fff}
+#gh .gerador-copy{margin-top:4px;background:#9eabc4}
+#gh #statusCopia{font-size:12px;color:#b9d9c5;text-align:center}
+#gh .gerador-sem-conta{color:#d5b98d;margin:8px 0 0}
+#gh .gerador-aviso{max-width:900px;margin:18px auto}
+#gh .gerador-voltar{max-width:900px;margin:10px auto}
+@media(max-width:600px){#gh[open]{padding:28px 18px}#gh .gerador-card{padding:17px}#gh #geradorJogo{height:190px}}

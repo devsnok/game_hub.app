@@ -1,0 +1,11 @@
+ATUALIZAÇÃO GAMEHUB — GERADOR DE CONTA
+
+- A seção de contas Steam foi substituída por Gerador de Conta.
+- A lista inclui os jogos enviados e R.E.P.O.
+- Contas cadastradas nesta versão: Counter-Strike 2 e R.E.P.O.
+- Jogos sem credenciais cadastradas exibem aviso e não inventam dados.
+- O botão COPIAR CREDENCIAIS copia LOGIN e SENHA.
+
+IMPORTANTE: as credenciais estão no arquivo gerador.js, no objeto CONTAS_AUTORIZADAS. Como esta é uma aplicação front-end, qualquer pessoa que tenha acesso aos arquivos ou ao código entregue ao navegador poderá inspecioná-las. Para proteger credenciais reais, mova o cadastro e a geração para um servidor com autenticação e controle de acesso.
+
+Abra o projeto conforme as instruções originais do LEIA-ME.txt.
